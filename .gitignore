@@ -1,12 +1,13 @@
 # Credentials - never commit
-wp-config.php
+public/wp-config.php
+public/wp-config-ddev.php
 
 # DDEV local secrets
 .ddev/.env
 .ddev/config.*.yaml
 
 # Uploads (large media files)
-wp-content/uploads/
+public/wp-content/uploads/
 
 # OS & editor
 .DS_Store
