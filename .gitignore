@@ -1,13 +1,27 @@
-# WordPress core (don't commit, install via composer/WP-CLI)
-web/wp/
-web/wp-includes/
-web/wp-admin/
+# WordPress core (install via WP-CLI, don't commit)
+wp-admin/
+wp-includes/
+wp-*.php
+xmlrpc.php
+index.php
+license.txt
+readme.html
+web/
 
 # WordPress config with credentials
-web/wp-config.php
+wp-config.php
 
-# Uploads (media files)
-web/wp-content/uploads/
+# Uploads (binary media, not versioned)
+wp-content/uploads/
+
+# Third-party plugins and themes (install via WP-CLI or composer)
+wp-content/plugins/
+wp-content/themes/twentytwenty*/
+wp-content/themes/twentyone*/
+wp-content/themes/twentytwo*/
+wp-content/themes/twentythree*/
+wp-content/themes/twentyfour*/
+wp-content/themes/twentyfive*/
 
 # DDEV local config overrides
 .ddev/.env
