@@ -1,0 +1,23 @@
+# WordPress core (don't commit, install via composer/WP-CLI)
+web/wp/
+web/wp-includes/
+web/wp-admin/
+
+# WordPress config with credentials
+web/wp-config.php
+
+# Uploads (media files)
+web/wp-content/uploads/
+
+# DDEV local config overrides
+.ddev/.env
+.ddev/config.*.yaml
+
+# OS & editor
+.DS_Store
+*.log
+.idea/
+.vscode/
+
+# Node
+node_modules/
