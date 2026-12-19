@@ -35,7 +35,7 @@ Values below come from `.ddev/config.yaml` and the WordPress files in `public/`:
 | Database | MariaDB 11.8 |
 | WordPress | 6.9.4 |
 | Themes | Twenty Twenty-Three 1.6, Twenty Twenty-Four 1.4, Twenty Twenty-Five 1.4 |
-| Plugins | Akismet 5.6, Hello Dolly |
+| Plugins | Akismet 5.6, Hello Dolly 1.7.2 |
 
 Xdebug is disabled in the committed DDEV config.
 
